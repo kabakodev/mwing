@@ -1,27 +1,26 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Poppins } from "next/font/google";
+import 'bootstrap/dist/css/bootstrap.min.css';
 import "./globals.css";
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+import Providers from "./Provider";
+const poppins = Poppins({
+  variable: "--font-poppins",
+  weight: ["200", "300", "400", "500", "700", "800"],
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export const metadata = {
-  title: "Design_on_da_track",
-  description: "Design_on_Da_Track est un label de production discographique malien situé à Lafiabougou.",
+  title: "Project",
+  description: "azerty",
 };
 
 
 export default function RootLayout({ children }) {
-   
+
   return (
-    <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        {children}
+    <html lang="fr">
+      <body className={`${poppins.variable}`}>
+        <Providers>{children}</Providers>
       </body>
     </html>
   );

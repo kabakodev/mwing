@@ -1,9 +1,8 @@
-
-
-import Studio from "./ui/Boutton/Music/Studio";
+import Link from "next/link";
 
 export default function Page() {
   return <>
-  <Studio/>
+  <h1>Apps</h1>
+<Link href="/admin">Aller à la page admin</Link>
   </>
 }
